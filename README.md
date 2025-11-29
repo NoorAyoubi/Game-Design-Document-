@@ -52,6 +52,7 @@ When the player enters the door area, a prompt appears: `"Press E to open"`.
   - Several rocks and small hills
   - Shiny jewels randomly scattered
   - Bright sky creating a positive and energetic atmosphere
+ 
 
 ---
 
@@ -59,3 +60,9 @@ When the player enters the door area, a prompt appears: `"Press E to open"`.
 - Players feel a mix of tension and excitement during gameplay.  
 - Sense of achievement when successfully collecting all jewels in time.  
 - Short, focused, and replayable game — fun to play multiple times.
+
+
+
+  [⬇️ Click here to download the game]
+  (https://drive.google.com/file/d/1e0ni0BF476ztZo5k6LEiq7f9wMAq_ibn/view?usp=drive_link)
+
